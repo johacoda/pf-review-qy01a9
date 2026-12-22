@@ -150,6 +150,8 @@
   /* retired steps, kept as aliases so old rules land on the scale: one pixel apart reads as a mistake */
   --t-12:var(--t-13); --t-17:var(--t-18); --t-22:var(--t-24); --t-26:var(--t-24); --t-48:var(--t-52);
   --t-lead:clamp(18px,2.2vw,20px); --t-d3:clamp(20px,3vw,24px); --t-d2:clamp(26px,4vw,40px); --t-d1:clamp(34px,6vw,52px);
+  /* the front page's one headline */
+  --t-hero:clamp(42px,5vw,68px);
   /* control heights: compact, standard, prominent */
   --h-sm:32px; --h-md:40px; --h-lg:48px;
   --s-3xs:2px; --s-xxs:4px; --s-2xs:6px; --s-xs:8px; --s-sm:12px; --s-md:16px; --s-lg:24px; --s-xl:32px; --s-xxl:48px; --s-3xl:64px;
